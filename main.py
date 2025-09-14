@@ -1,3 +1,9 @@
+import sys
+import types
+
+# Fake audioop module so discord.py won't crash on import
+sys.modules['audioop'] = types.ModuleType("audioop")
+
 import os
 import discord
 from discord import app_commands
